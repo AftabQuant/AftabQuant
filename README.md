@@ -1,213 +1,33 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:0e75b6&height=210&section=header&text=Md%20Aftab%20Uddin&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20Trainee%20%40%20EPAM%20Systems&descAlignY=58&descSize=20"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=39D6FF&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=70&lines=Aspiring+Data+Analyst+%7C+Data+Scientist;Machine+Learning+%26+NLP+Enthusiast;Turning+raw+data+into+real+decisions" alt="Typing SVG" />
-</a>
-
-<img src="assets/glow-marquee.svg" width="100%" alt="scrolling neon banner"/>
-
-<br/><br/>
-
-<p>
-<img src="https://komarev.com/ghpvc/?username=aftabquant&label=PROFILE+VIEWS&color=5B8FC7&style=for-the-badge&labelColor=0b0d12"/><img src="https://img.shields.io/github/followers/aftabquant?label=FOLLOWERS&style=for-the-badge&color=8A7AB0&labelColor=0b0d12&logo=github&logoColor=8A7AB0"/><img src="https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/AftabQuant/YOUR_GIST_ID_HERE/raw/repo-count.json&style=for-the-badge&labelColor=0b0d12"/>
-</p>
-
-<p>
-<a href="https://www.linkedin.com/in/md-aftab-uddin/"><img src="assets/cards/linkedin.svg" width="105"/></a><a href="mailto:aftabuddin.mhd@gmail.com"><img src="assets/cards/email.svg" width="105"/></a><a href="https://leetcode.com/aftabcoder"><img src="assets/cards/leetcode.svg" width="105"/></a><a href="https://instagram.com/always_aaftab"><img src="assets/cards/instagram.svg" width="105"/></a><a href="https://drive.google.com/file/d/1t2ih4FFAd9-aqdLKbFPv7OOAnLyYzruK/view?usp=drive_link"><img src="assets/cards/resume.svg" width="105"/></a>
-</p>
-
-<sub>✅ Views, Followers &amp; Public Repos are fetched live from the GitHub API — no fabricated data.</sub>
-
-</div>
-
----
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-### 🧑‍💻 About Me
-
-```yaml
-name: Md Aftab Uddin
-role: Data Engineering Trainee @ EPAM Systems
-education: B.Tech Computer Science (Data Science), Haldia Institute of Technology (Graduated)
-focus: [Data Engineering, Machine Learning, NLP, Computer Vision]
-currently_learning: [Azure Cloud, Docker, Linux, Power BI, Advanced Python]
-volunteering: Teacher @ Samarpan Society NGO (tuition in Bengali)
-fun_fact: "I'm an overthinker who pays great attention to detail 🔍"
-```
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-- 🔭 Building end-to-end **ML pipelines** and real-world data analysis workflows
-- ☁️ Studying for an **Azure cloud certification** — SQL Managed Instance, cost models, and more
-- 🐧 Growing foundational skills in **Linux** and **Docker**
-- 🌱 Currently deepening knowledge of **NLP, CNNs, and Power BI**
-- 🤝 Open to collaborating on data engineering & ML projects
-- 💬 Ask me about Python, SQL, data pipelines, or NLP/CV projects
-
-</td>
-<td width="40%" valign="top" align="center">
-
-```mermaid
-%%{init: {'theme':'dark'}}%%
-timeline
-    title Learning Roadmap
-    Foundations : Python : SQL : Java
-    Data Analysis : Pandas : NumPy : Power BI
-    ML / NLP : Scikit-learn : NLP : CNNs
-    Cloud & Infra : Docker : Linux : Azure
-```
-
-</td>
-</tr>
-</table>
-
----
-
-### 🚀 Featured Projects
-
-<details open>
-<summary><b>🖼️ EdgeAwareNet — CNN Edge-Aware Image Filtering</b></summary>
-<br/>
-
-B.Tech final-year project: a CNN-based deep edge-aware image filtering system trained on the GoPro dataset, with a full project presentation built using `pptxgenjs`.
-
-`Python` `PyTorch` `CNN` `Computer Vision`
-</details>
-
-<details>
-<summary><b>💬 Twitter Sentiment Analysis</b></summary>
-<br/>
-
-NLP sentiment classifier built during a Final Year Internship at Euphoria GenX, documented in a formatted `.docx` report. **ExtraTreesClassifier** was the best-performing model. A later self-review identified data leakage, missing text preprocessing, and suboptimal TF-IDF configuration — with transformer-based models recommended as the next step.
-
-`Python` `NLP` `Scikit-learn` `TF-IDF`
-</details>
-
-<details>
-<summary><b>🧩 ProfileCraft</b></summary>
-<br/>
-
-A single-file HTML portal that generates professional company profile summaries using the Claude API, tailored to a data-engineering context.
-
-`HTML` `Claude API` `Prompt Engineering`
-</details>
-
-<details>
-<summary><b>🗄️ Full-Stack Database Projects</b></summary>
-<br/>
-
-Two projects exploring how frontend interfaces connect to database backends: one built with **Gradio + PostgreSQL**, the other with **FastAPI + plain HTML/JS**, with a focus on event-handler wiring and `fetch()` API patterns.
-
-`Python` `FastAPI` `Gradio` `PostgreSQL`
-</details>
-
-<details>
-<summary><b>📊 SQL Window Functions Practice</b></summary>
-<br/>
-
-A progressively complex series of PostgreSQL exercises on the Oracle SH schema — `RANK()`, `SUM() OVER()`, `LAG()`, `CUME_DIST()`, and multi-year comparative reporting, including a two-stage filtering pattern for year-over-year comparisons.
-
-`PostgreSQL` `SQL` `Window Functions`
-</details>
-
-<br/>
-
-<div align="center">
-📌 <a href="https://github.com/AftabQuant/Machine-Learning-Project.git">Data Science Project</a> &nbsp;·&nbsp;
-<a href="https://github.com/AftabQuant/Data-Analysis-Project">Data Analysis & ML Projects</a>
-</div>
-
----
-
-### 🧰 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,mysql,postgresql,mongodb,pytorch,docker,azure,linux,git,fastapi,html,css&theme=dark" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-| Category | Tools |
-|---|---|
-| **Languages** | Python, Java, C, SQL |
-| **Data & ML** | Pandas, NumPy, Scikit-learn, PyTorch, Seaborn |
-| **Data Engineering** | PostgreSQL, MySQL, MongoDB, FastAPI |
-| **Cloud & DevOps** | Azure, Docker, Linux, Git |
-| **Visualization** | Power BI, Matplotlib, Seaborn |
-
-</div>
-
----
-
-### 📊 GitHub Stats & Push History
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=aftabquant&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=10"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aftabquant&layout=compact&theme=tokyonight&langs_count=8&border_radius=10"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aftabquant&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak stats"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aftabquant&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
-
-</div>
-
-> ℹ️ Every widget above is a **live badge pulled from the GitHub API** — your real commit/push history, streaks, and language stats are untouched and update automatically.
-
-#### 🐍 Contribution Snake
-
-Add the included `.github/workflows/snake.yml` to your repo (already generated for you below) to get an animated snake that "eats" your contribution graph. Once the workflow runs once, this line will render it:
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/aftabquant/aftabquant/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
-</div>
-
----
-
-### 🏆 Trophies & Achievements
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=aftabquant&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10"/>
-</div>
-
----
-
-### 🧮 LeetCode Progress
-
-<div align="center">
-<img src="https://leetcard.jacoblin.cool/aftabcoder?theme=dark&font=Baloo%202&ext=heatmap" alt="LeetCode stats"/>
-</div>
-
----
-
-### 💡 Dev Quote of the Day
-
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote"/>
-</div>
-
----
-
-### 🌐 Connect With Me
-
+<!-- One line per strip. Widths in a strip add up to 100%, so keep its images together with no spaces. Phones load the versions in assets/profile/phone. -->
 <p align="center">
-<a href="https://www.linkedin.com/in/md-aftab-uddin/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="32" width="42" /></a>
-<a href="https://instagram.com/always_aaftab" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="32" width="42" /></a>
-<a href="https://www.leetcode.com/aftabcoder" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode" height="32" width="42" /></a>
-<a href="mailto:aftabuddin.mhd@gmail.com" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="gmail" height="32" width="42" /></a>
+<a id="home" href="https://github.com/AftabQuant"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/nav-logo.svg"><img align="top" src="assets/profile/nav-logo.svg" width="27%" alt="AftabQuant"></picture></a><a href="#home"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/nav-home.svg"><img align="top" src="assets/profile/nav-home.svg" width="8%" alt="Home"></picture></a><a href="#about"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/nav-about.svg"><img align="top" src="assets/profile/nav-about.svg" width="8%" alt="About"></picture></a><a href="#services"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/nav-services.svg"><img align="top" src="assets/profile/nav-services.svg" width="8%" alt="Services"></picture></a><a href="#skills"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/nav-skills.svg"><img align="top" src="assets/profile/nav-skills.svg" width="8%" alt="Skills"></picture></a><a href="#projects"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/nav-projects.svg"><img align="top" src="assets/profile/nav-projects.svg" width="8%" alt="Projects"></picture></a><a href="#journey"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/nav-journey.svg"><img align="top" src="assets/profile/nav-journey.svg" width="8%" alt="Journey"></picture></a><a href="#contact"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/nav-contact.svg"><img align="top" src="assets/profile/nav-contact.svg" width="8%" alt="Contact"></picture></a><a href="mailto:aftabuddin.mhd@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/nav-talk.svg"><img align="top" src="assets/profile/nav-talk.svg" width="17%" alt="Let&#x27;s talk"></picture></a>
+<picture><source media="(max-width: 640px)" srcset="assets/profile/phone/hero.svg"><img align="top" src="assets/profile/hero.svg" width="100%" alt="Hello, I&#x27;m Md Aftab Uddin, Data Engineer at EPAM Systems. Building with Python and SQL, growing into Spark, Azure Databricks and Kafka."></picture>
+<a href="mailto:aftabuddin.mhd@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/hero-contact.svg"><img align="top" src="assets/profile/hero-contact.svg" width="20%" alt="Contact me"></picture></a><a href="https://github.com/AftabQuant?tab=repositories"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/hero-work.svg"><img align="top" src="assets/profile/hero-work.svg" width="19%" alt="View my work"></picture></a><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/hero-photo-mid.svg"><img align="top" src="assets/profile/hero-photo-mid.svg" width="61%" alt=""></picture>
+<a href="https://github.com/AftabQuant"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/hero-github.svg"><img align="top" src="assets/profile/hero-github.svg" width="9.7%" alt="GitHub"></picture></a><a href="https://www.linkedin.com/in/md-aftab-uddin/"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/hero-linkedin.svg"><img align="top" src="assets/profile/hero-linkedin.svg" width="5.4%" alt="LinkedIn"></picture></a><a href="https://leetcode.com/aftabcoder"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/hero-leetcode.svg"><img align="top" src="assets/profile/hero-leetcode.svg" width="5.4%" alt="LeetCode"></picture></a><a href="mailto:aftabuddin.mhd@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/hero-email.svg"><img align="top" src="assets/profile/hero-email.svg" width="5.7%" alt="Email"></picture></a><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/hero-photo-end.svg"><img align="top" src="assets/profile/hero-photo-end.svg" width="73.8%" alt=""></picture>
+<a id="about" href="#about"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/about.svg"><img align="top" src="assets/profile/about.svg" width="100%" alt="About me: Data engineer with a B.Tech in Computer Science (Data Science) from Haldia Institute of Technology, and a background in SQL, analytics and machine learning projects. An overthinker who pays great attention to detail. 13 public repos, 5 analysis projects, 300+ LeetCode problems solved. Based in Hooghly, West Bengal."></picture></a>
+<a href="https://www.linkedin.com/in/md-aftab-uddin/"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/about-linkedin.svg"><img align="top" src="assets/profile/about-linkedin.svg" width="23%" alt="View LinkedIn"></picture></a><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/about-end.svg"><img align="top" src="assets/profile/about-end.svg" width="77%" alt=""></picture>
+<a id="services" href="#services"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/services.svg"><img align="top" src="assets/profile/services.svg" width="100%" alt="My services"></picture></a>
+<a href="#skills"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/service-pipelines.svg"><img align="top" src="assets/profile/service-pipelines.svg" width="27.1%" alt="Data Pipelines: ETL and ELT work that cleans and shapes data with Python and SQL."></picture></a><a href="https://github.com/AftabQuant/Data-Analysis-Course/tree/main/MySQL"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/service-sql.svg"><img align="top" src="assets/profile/service-sql.svg" width="22.9%" alt="SQL &amp; Databases: Joins, CTEs, window functions and procedures in MySQL and PostgreSQL."></picture></a><a href="#skills"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/service-lakehouse.svg"><img align="top" src="assets/profile/service-lakehouse.svg" width="22.9%" alt="Lakehouse: Learning Spark, Azure Databricks, Delta Lake and ADLS."></picture></a><a href="https://github.com/AftabQuant/Data-Analysis-Project"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/service-dashboards.svg"><img align="top" src="assets/profile/service-dashboards.svg" width="27.1%" alt="Dashboards: Power BI and Excel dashboards on sales, e-commerce and streaming-catalogue data."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="assets/profile/phone/pipeline.svg"><img align="top" src="assets/profile/pipeline.svg" width="100%" alt="How data moves: Ingest (files, APIs, Kafka), Process (Python, PySpark), Store (Delta Lake, PostgreSQL), Serve (SQL, Power BI)"></picture>
+<a id="skills" href="#skills"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/skills.svg"><img align="top" src="assets/profile/skills.svg" width="100%" alt="Used in projects: Python, SQL, MySQL, PostgreSQL, Pandas, Power BI, Git, Scikit-learn, PyTorch, FastAPI. Learning now: Spark, PySpark, Kafka, Azure Databricks, Delta Lake, ADLS, MongoDB, Docker, Linux, GitLab CI/CD."></picture></a>
+<a id="projects" href="#projects"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/projects.svg"><img align="top" src="assets/profile/projects.svg" width="76%" alt="Featured projects"></picture></a><a href="https://github.com/AftabQuant?tab=repositories"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/projects-all.svg"><img align="top" src="assets/profile/projects-all.svg" width="24%" alt="View all projects"></picture></a>
+<a href="https://github.com/AftabQuant/Data-Analysis-Project/tree/main/Target%20Company%20Project"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/project-target.svg"><img align="top" src="assets/profile/project-target.svg" width="34.7%" alt="Target E-commerce Analysis: Python, MySQL, Power BI, Excel"></picture></a><a href="https://github.com/AftabQuant/Data-Analysis-Project/tree/main/Pizza%20Sales%20Project"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/project-pizza.svg"><img align="top" src="assets/profile/project-pizza.svg" width="30.5%" alt="Pizza Sales Analysis: Python, MySQL, Power BI, Excel"></picture></a><a href="https://github.com/AftabQuant/Data-Analysis-Project/tree/main/Netflix%20Analysis%20Project%20With%20Dashboard"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/project-netflix.svg"><img align="top" src="assets/profile/project-netflix.svg" width="34.8%" alt="Netflix Data Analysis: Python, Pandas, Power BI"></picture></a>
+<a id="journey" href="#journey"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/journey.svg"><img align="top" src="assets/profile/journey.svg" width="100%" alt="Journey: Data Engineer at EPAM Systems; B.Tech CS (Data Science), Haldia Institute of Technology; volunteer teacher at Samarpan Society NGO"></picture></a>
+<a id="contact" href="#contact"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/contact.svg"><img align="top" src="assets/profile/contact.svg" width="34.5%" alt="Get in touch: let&#x27;s build something with data together"></picture></a><a href="mailto:aftabuddin.mhd@gmail.com?subject=Hello%20from%20GitHub&amp;body=Name%3A%0AProject%20type%3A%0ATopic%3A%0A%0AMessage%3A%0A"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/contact-form.svg"><img align="top" src="assets/profile/contact-form.svg" width="37.2%" alt="Send me an email"></picture></a><a href="mailto:aftabuddin.mhd@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/contact-info.svg"><img align="top" src="assets/profile/contact-info.svg" width="28.3%" alt="aftabuddin.mhd@gmail.com, EPAM Systems, Hooghly, West Bengal"></picture></a>
+<a href="https://github.com/AftabQuant"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/footer-brand.svg"><img align="top" src="assets/profile/footer-brand.svg" width="34.5%" alt="AftabQuant"></picture></a><a href="#home"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/footer-links.svg"><img align="top" src="assets/profile/footer-links.svg" width="19.5%" alt="Back to top"></picture></a><a href="#services"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/footer-services.svg"><img align="top" src="assets/profile/footer-services.svg" width="20.7%" alt="Services"></picture></a><a href="https://github.com/AftabQuant"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/footer-github.svg"><img align="top" src="assets/profile/footer-github.svg" width="5.7%" alt="GitHub"></picture></a><a href="https://www.linkedin.com/in/md-aftab-uddin/"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/footer-linkedin.svg"><img align="top" src="assets/profile/footer-linkedin.svg" width="4.8%" alt="LinkedIn"></picture></a><a href="https://leetcode.com/aftabcoder"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/footer-leetcode.svg"><img align="top" src="assets/profile/footer-leetcode.svg" width="4.8%" alt="LeetCode"></picture></a><a href="mailto:aftabuddin.mhd@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/profile/phone/footer-email.svg"><img align="top" src="assets/profile/footer-email.svg" width="10%" alt="Email"></picture></a>
+<picture><source media="(max-width: 640px)" srcset="assets/profile/phone/footer-end.svg"><img align="top" src="assets/profile/footer-end.svg" width="100%" alt=""></picture>
 </p>
 
-<div align="center">
-<sub>⚡ Thanks for stopping by — explore my repositories or reach out to collaborate on a data project! ⚡</sub>
-</div>
+<details>
+<summary><b>More projects and GitHub activity</b></summary>
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:2c5364,100:0f2027&height=120&section=footer"/>
+- **[Twitter Sentiment Analysis](https://github.com/AftabQuant/Machine-Learning-Project/tree/main/Twitter%20Sentiment%20Analysis%20Project)**: TF-IDF and ExtraTreesClassifier pipeline with a Gradio interface.
+- **[Driver Safety and Behavior Prediction](https://github.com/AftabQuant/Driver-Safety-and-Behavior-Prediction-Project)**: driver attentiveness and drowsiness detection with YOLOv5, ResNet-50 and LSTM models.
+- **Code not public yet**: full-stack database apps (Gradio + PostgreSQL, FastAPI + HTML/JS), PostgreSQL window-function exercises, EdgeAwareNet and ProfileCraft.
+
+<img src="https://raw.githubusercontent.com/AftabQuant/AftabQuant/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
+
+[Instagram](https://instagram.com/always_aaftab)
+
+</details>
